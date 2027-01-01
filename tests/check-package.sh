@@ -6,7 +6,7 @@ export LC_ALL=C
 cd "$(dirname "$0")/.."
 readonly pkg=infiltrator-archive-zstd version=$(<VERSION)
 readonly directory='/System/Resources/DataTypes/Archives'
-readonly target="$directory/sample-archive-zstd.so"
+readonly target="$directory/archive-zstd.so"
 portable="dist/${pkg}_${version}_amd64.deb"
 run="dist/archive-zstd-$version-native-installer.run"
 work=$(mktemp -d)
